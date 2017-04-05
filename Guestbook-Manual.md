@@ -22,7 +22,7 @@ In order to change tags, open the config.js file, which takes place in this path
 You can remove or edit a tag as you wish in this code line
 
 
-                    tags: ['Artist', 'Activist', 'Male', 'Female', 'Student', 'Professor', 'DSIMaker', 'PolicyMaker']
+      tags: ['Artist', 'Activist', 'Male', 'Female', 'Student', 'Professor', 'DSIMaker', 'PolicyMaker']
                   
 
 ### Background Image
@@ -32,8 +32,8 @@ Replace the DSI.jpg of the following code, with the name of your image.
 You can find the code in the following path: /var/www/html/mazi-board/src/www/js/templates/header_tmpl.html
 
                     
-                      <div class="header-bar"></div>
-                      <div class="header-image column"><img src="images/DSI.jpg"></div>
+                   <div class="header-bar"></div>
+                   <div class="header-image column"><img src="images/DSI.jpg"></div>
                     
                   
 
