@@ -13,7 +13,7 @@ To moderate the content, you go to local.mazizone.eu:8081/#admin
 For slideshow local.mazizone.eu:8081/#projection
 
 
-##Appearance and input
+## Appearance and input
 
 You can modify the appearance of the GuestBook
 
@@ -27,7 +27,7 @@ You can remove or edit a tag as you wish in this code line
                     tags: ['Artist', 'Activist', 'Male', 'Female', 'Student', 'Professor', 'DSIMaker', 'PolicyMaker']
                   
 
-###Background Image
+### Background Image
 
 In order to change the background image, save the image you want in the following path: /var/www/html/mazi-board/src/www/images
 Replace the DSI.jpg of the following code, with the name of your image.
@@ -39,7 +39,7 @@ You can find the code in the following path: /var/www/html/mazi-board/src/www/js
                     
                   
 
-###Admin Password
+### Admin Password
 
 In order to change the admin password, open the config.js file ,which takes place in this path: /var/www/html/mazi-board/src/node/config.js,
 and then fill the authPassword with the password you like.
