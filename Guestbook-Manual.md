@@ -35,7 +35,7 @@ You can find the code in the following path: /var/www/html/mazi-board/src/www/js
                    <div class="header-bar"></div>
                    <div class="header-image column"><img src="images/DSI.jpg"></div>
                     
-                  
+Alternatively, you could just replace the file "header-img.png" with the new image file. If you have a hybrid letterbox, in the same folder you can also replace the "logo" image by replacing the file "logo.png" in the same repository.               
 
 ### Admin Password
 
@@ -55,10 +55,12 @@ In order to change the message, open the submission_input_tmpl.html file , which
 and then change the message (Click here to join the Guest Book...) with the message you wish to be displayed. 
 
 
-### Customising header logo
+### Setting upload size of files and formats
 
-To enable localisation of look-and-feel
+To customise file upload size and file formats,
+edit the following file:
 
+/var/www/html/mazi-board/src/node/config.js
 
 
 ### Changing font colours
@@ -66,24 +68,11 @@ To enable localisation of look-and-feel
 To enable localisation of look-and-feel
 
 
-
 ### Changing text in submission forms
 
 To enable localisation of look-and-feel
 
 
-### Setting upload size of files
-
-To customise file upload size
-
-Change in:
-
-/var/www/html/mazi-board/src/node/config.js
-
-
-### Choosing which file formats to allow
-
-To customise which formats are allowed
 
 
 
