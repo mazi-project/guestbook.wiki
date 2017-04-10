@@ -8,17 +8,18 @@ Expected level of expertise: Competent at working on the command line. The crede
 To moderate the content, you go to local.mazizone.eu:8081/#admin
 (username: admin password: mazizone), where you can delete any submission that is inappropriate.
 
-For slideshow local.mazizone.eu:8081/#projection
+For slideshow: http://portal.mazizone.eu:8081/#projection *
 
+For tablet view: http://portal.mazizone.eu:8081/#tablet *
 
-## Appearance and input
+* all links work when you are connected to your MAZI Zone.
 
-You can modify the appearance of the GuestBook
 
 
 ### Tags
 
-In order to change tags, open the config.js file, which takes place in this path: /var/www/html/mazi-board/src/www/js/config.js
+In order to change tags, open the config.js file, which takes place in this path: 
+**/var/www/html/mazi-board/src/www/js/config.js**
 You can remove or edit a tag as you wish in this code line
 
 
@@ -27,9 +28,11 @@ You can remove or edit a tag as you wish in this code line
 
 ### Background Image
 
-In order to change the background image, save the image you want in the following path: /var/www/html/mazi-board/src/www/images
+In order to change the background image, save the image you want in the following path: 
+**/var/www/html/mazi-board/src/www/images**
 Replace the DSI.jpg of the following code, with the name of your image.
-You can find the code in the following path: /var/www/html/mazi-board/src/www/js/templates/header_tmpl.html
+You can find the code in the following path: 
+**/var/www/html/mazi-board/src/www/js/templates/header_tmpl.html**
 
                     
                    <div class="header-bar"></div>
@@ -37,9 +40,18 @@ You can find the code in the following path: /var/www/html/mazi-board/src/www/js
                     
 Alternatively, you could just replace the file "header-img.png" with the new image file. If you have a hybrid letterbox, in the same folder you can also replace the "logo" image by replacing the file "logo.png" in the same repository.               
 
+
+## Appearance and input
+
+You can further modify the appearance of the GuestBook manually by editing the various templates here: 
+**/var/www/html/mazi-board/src/www/js/templates/**
+
+
+
 ### Admin Password
 
-In order to change the admin password, open the config.js file ,which takes place in this path: /var/www/html/mazi-board/src/node/config.js,
+In order to change the admin password, open the config.js file ,which takes place in this path: 
+**/var/www/html/mazi-board/src/node/config.js**,
 and then fill the authPassword with the password you like.
 
                     
@@ -51,8 +63,9 @@ and then fill the authPassword with the password you like.
 
 ### Message
 
-In order to change the message, open the submission_input_tmpl.html file , which takes place in this path: /var/www/html/mazi-board/src/www/js/templates/submission_input_tmpl.html,
-and then change the message (Click here to join the Guest Book...) with the message you wish to be displayed. 
+In order to change the message, open the submission_input_tmpl.html file , which takes place in this path: 
+**/var/www/html/mazi-board/src/www/js/templates/submission_input_tmpl.html**,
+and then change the message (i.e., "Click here to join the Guest Book" ...) with the message you wish to be displayed. 
 
 
 ### Setting upload size of files and formats
@@ -60,18 +73,17 @@ and then change the message (Click here to join the Guest Book...) with the mess
 To customise file upload size and file formats,
 edit the following file:
 
-/var/www/html/mazi-board/src/node/config.js
+**/var/www/html/mazi-board/src/node/config.js**
 
 
 ### Changing font colours
 
-To enable localisation of look-and-feel
+The main css is available at: **/var/www/html/mazi-board/src/www/css/**
 
 
-### Changing text in submission forms
+### Saving the content of a MAZI Zone deployment
 
-To enable localisation of look-and-feel
-
+If you want to record the input of a specific MAZI Zone deployment for future use or archiving, and until the corresponding admin function is properly implemented, you can copy the folder "/var/files/" to another folder (e.g., "cp -r ./files files_[date]_[place]"). This new folder can be compressed and transferred to a local storage.
 
 
 
