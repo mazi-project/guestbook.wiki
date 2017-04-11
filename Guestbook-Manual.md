@@ -80,7 +80,7 @@ edit the following file:
 
 **/var/www/html/mazi-board/src/node/config.js**
 
-By default, the maximum file upload size is 1024 x 1024 x 2 bytes. The following file types are allowed: 'image/jpg','image/jpeg','image/png','image/gif'
+By default, the maximum file upload size is 1024 x 1024 x 2 bytes (2 Mb). The following file types are allowed: 'image/jpg','image/jpeg','image/png','image/gif'
 
 
 
