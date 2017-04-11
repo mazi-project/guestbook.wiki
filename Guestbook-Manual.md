@@ -1,6 +1,6 @@
 This is the detailed documentation for the administration of the mazi-board application. Please refer to the MAZI Zone admin manual for configurations related to the networking settings, like changing visible SSID to enable local installation to broadcast custom name when users search for available networks, and other settings.
 
-_**Expected level of expertise:**_ Competent at working on the command line. 
+_**Expected level of expertise for this document:**_ Competent at working on the linux command line. 
 
 **SSH credentials:** ssh pi@portal.mazizone.eu, password: mazizone  
 
