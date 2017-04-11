@@ -1,10 +1,10 @@
-The MAZI Guestbook is an application developed initially by https://github.com/lutzer, to complement the Hybrid LetterBox: http://www.design-research-lab.org/projects/hybrid-letter-box/, offering a local offline application to view, comment, and add new cards through an end-device.
+The MAZI Guestbook is a web-based application that allows users to post short texts and images without prior sign-up, that are then displayed in a composite view ordered by how recently they were posted. This application is part of the MAZI toolkit and is being further developed to be used as a generic application for sharing ideas, photos, and more, related to the specific place where a MAZI Zone is deployed (offline local services), as a form of digital Guestbook. Alternative views are enabled to allow slideshow views (e.g. for projection) or tablet viewing.
 
-As part of the MAZI toolkit is being further developed to be used as a generic application for sharing ideas, photos, and more, related to the specific place where a MAZI Zone is deployed, a form of digital Guestbook.
+The application was initially developed by https://github.com/lutzer, to complement the Hybrid LetterBox: http://www.design-research-lab.org/projects/hybrid-letter-box/, offering a local offline application to view, comment, and add new cards through an end-device.
 
 You can try out the current version of the Guestbook at MAZI's demo server here: http://demo.mazizone.eu:8081/
 
-Note also that the MAZI Guestbook, is an under development application and we would appreciate to receive your feedback on bugs and desired features but also your contributions in the code, if you are a developer.
+Please also note that the MAZI Guestbook is an under development application and we would appreciate to receive your feedback on bugs and desired features but also your contributions in the code, if you are a developer.
 
 Guidelines for customizing your Guestbook (assuming you can use a remote terminal) are available here: https://github.com/mazi-project/guestbook/wiki/Guestbook-Manual
 
