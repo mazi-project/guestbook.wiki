@@ -18,7 +18,7 @@ For tablet view: http://portal.mazizone.eu:8081/#tablet *
 
 ### Tags
 
-In order to change tags, open the config.js file, which takes place in this path: 
+In order to change tags, open the config.js file, which is held here: 
 **/var/www/html/mazi-board/src/www/js/config.js**
 You can remove or edit a tag as you wish in this code line
 
