@@ -75,10 +75,14 @@ and then change the message (i.e., "Click here to join the Guest Book" ...) with
 
 ### Setting upload size of files and formats
 
-To customise file upload size and file formats,
+To customise the file upload size and file formats allowed,
 edit the following file:
 
 **/var/www/html/mazi-board/src/node/config.js**
+
+By default, the maximum file upload size is 1024 x 1024 x 2 bytes. The following file types are allowed: 'image/jpg','image/jpeg','image/png','image/gif'
+
+
 
 
 ### Changing font colours
