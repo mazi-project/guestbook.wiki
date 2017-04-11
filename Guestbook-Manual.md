@@ -23,7 +23,7 @@ As well as standard web browser presentation of content, GuestBook supports two 
 
 ### Tags
 
-In order to change tags, open the config.js file, which is held here: 
+When contributing a post, users are offered predefined tag boxes to select to give profile information. These can be edited by the administrator. In order to change tags, open the config.js file, which is held here: 
 **/var/www/html/mazi-board/src/www/js/config.js**
 You can remove or edit a tag as you wish in this code line
 
