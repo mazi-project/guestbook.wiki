@@ -7,12 +7,15 @@ _**Expected level of expertise for this document:**_ Competent at working on the
 
 ## Administration Guide
 
-To moderate the content, you go to local.mazizone.eu:8081/#admin
-(username: admin password: mazizone), where you can delete any submission that is inappropriate.
+### To moderate posted content
+Go to local.mazizone.eu:8081/#admin (username: admin password: mazizone), where you can delete any submission that is inappropriate.
 
-For slideshow: http://portal.mazizone.eu:8081/#projection *
+### Alternative views of content
+As well as standard web browser presentation of content, GuestBook supports two other views of content
 
-For tablet view: http://portal.mazizone.eu:8081/#tablet *
+_Slideshow view:_ http://portal.mazizone.eu:8081/#projection *
+
+_Tablet view: _http://portal.mazizone.eu:8081/#tablet *
 
 * all links work when you are connected to your MAZI Zone.
 
