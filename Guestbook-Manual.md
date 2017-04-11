@@ -13,9 +13,9 @@ Go to local.mazizone.eu:8081/#admin (username: admin password: mazizone), where 
 ### Alternative views of content
 As well as standard web browser presentation of content, GuestBook supports two other views of content
 
-_Slideshow view:_ http://portal.mazizone.eu:8081/#projection *
+**Slideshow view:** http://portal.mazizone.eu:8081/#projection *
 
-_Tablet view: _http://portal.mazizone.eu:8081/#tablet *
+**Tablet view:** http://portal.mazizone.eu:8081/#tablet *
 
 * all links work when you are connected to your MAZI Zone.
 
