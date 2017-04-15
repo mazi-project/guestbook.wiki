@@ -8,7 +8,7 @@ _**Expected level of expertise for this document:**_ Competent at working on the
 ## Administration Guide
 
 ### To moderate posted content
-Go to local.mazizone.eu:8081/#admin (username: admin password: mazizone), where you can delete any submission that is inappropriate.
+Go to **local.mazizone.eu:8081/#admin** (username: admin password: mazizone), where you can delete any submission that is inappropriate.
 
 ### Alternative views of content
 As well as standard web browser presentation of content, GuestBook supports two other views of content
