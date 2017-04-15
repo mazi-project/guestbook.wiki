@@ -1,4 +1,4 @@
-This is the detailed documentation for the administration of the mazi-board application. This represents the latest version of the mazi-board application documentation. Periodic snapshots of this document are frozen and copied into the releases of the MAZI toolkit (URI to be put here). 
+This is the detailed documentation for the administration of the mazi-board application. This represents the latest version of the mazi-board application documentation. Periodic snapshots of this document are frozen and copied into the releases of the MAZI toolkit (http://nitlab.inf.uth.gr/mazi-img/MAZI-toolkit-v1.5/). 
 
 Please also refer to the MAZI Zone admin manual for configurations related to the networking settings, like changing the visible SSID to enable local installations to broadcast a custom network name when users search for available networks.
 
