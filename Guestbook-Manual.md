@@ -30,7 +30,7 @@ When contributing a post, users are offered predefined tag boxes to select to gi
 You can remove or edit a tag as you wish in this code line
 
 
-      tags: ['Artist', 'Activist', 'Male', 'Female', 'Student', 'Professor', 'DSIMaker', 'PolicyMaker']
+      tags: ['Tag1', 'Tag2', 'Tag3', 'Tag4']
                   
 
 ### Background Image
