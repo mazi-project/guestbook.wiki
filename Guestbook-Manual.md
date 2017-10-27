@@ -21,6 +21,20 @@ As well as standard web browser presentation of content, GuestBook supports two 
 
 * all links work when you are connected to your MAZI Zone.
 
+## Exporting content from Guestbook:
+
+In order to enable data analysis, or adding to another guestbook, or another form of download ("show me all the posts for the last month"), you can export all the posts from the Guestbook application of your MAZI Zone using the following link http://portal.mazizone.eu/admin_snapshot
+
+## Known bugs and feature requests:
+
+See: https://github.com/mazi-project/mazi-board/issues and please feel free to contribute.
+
+
+## Under development features
+
+
+THE FOLLOWING GUIDELINES ARE DEPRECATED
+Since version 2 of the toolkit, you can configure all the following through the administrator interface here http://portal.mazizone.eu/admin_application.
 
 
 ### Tags
@@ -95,19 +109,3 @@ The main css is available at: **/var/www/html/mazi-board/src/www/css/**
 ### Saving the content of a MAZI Zone deployment
 
 If you want to record the input of a specific MAZI Zone deployment for future use or archiving, and until the corresponding admin function is properly implemented, you can copy the folder "/var/files/" to another folder (e.g., "cp -r ./files files_[date]_[place]"). This new folder can be compressed and transferred to a local storage.
-
-
-
-
-## Known bugs and feature requests:
-
-See: https://github.com/mazi-project/mazi-board/issues and please feel free to contribute.
-
-
-## Under development features
-
-- Exporting content from Guestbook: to enable data analysis, or adding to another guestbook, or another form of download ("show me all the posts for the last month")
-
-- Admin interface for customizing header image, tags, etc.
-
-
