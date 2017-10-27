@@ -2,11 +2,6 @@ This is the detailed documentation for the administration of the Guestbook appli
 
 Please also refer to the MAZI Zone admin manual for configurations related to the networking settings, like changing the visible SSID to enable local installations to broadcast a custom network name when users search for available networks.
 
-_**Expected level of expertise for this document:**_ Competent at working on the linux command line. 
-
-**SSH credentials:** ssh pi@portal.mazizone.eu, password: mazizone  
-
-
 ## Administration Guide
 
 ### To moderate posted content
@@ -38,6 +33,7 @@ See: https://github.com/mazi-project/mazi-board/issues and please feel free to c
 ## THE FOLLOWING GUIDELINES ARE DEPRECATED
 You can still follow the next sections, but for your convenience since version 2 of the toolkit, you can configure all the following through the administrator interface here http://portal.mazizone.eu/admin_guestbook.
 
+**SSH credentials:** ssh pi@portal.mazizone.eu, password: mazizone  
 
 ### Tags
 
