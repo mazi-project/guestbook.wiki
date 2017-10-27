@@ -23,7 +23,7 @@ As well as standard web browser presentation of content, GuestBook supports two 
 
 ## Exporting content from Guestbook:
 
-In order to enable data analysis, or adding to another guestbook, or another form of download ("show me all the posts for the last month"), you can export all the posts from the Guestbook application of your MAZI Zone using the following link http://portal.mazizone.eu/admin_snapshot
+In order to enable data analysis, or adding to another guestbook, or another form of download ("show me all the posts for the last month"), you can export all the posts from the Guestbook application of your MAZI Zone using the following link, when connected to a MAZI Zone: http://portal.mazizone.eu/admin_snapshot
 
 ## Known bugs and feature requests:
 
