@@ -36,7 +36,7 @@ See: https://github.com/mazi-project/mazi-board/issues and please feel free to c
 
 
 ## THE FOLLOWING GUIDELINES ARE DEPRECATED
-Since version 2 of the toolkit, you can configure all the following through the administrator interface here http://portal.mazizone.eu/admin_guestbook.
+You can still follow the next sections, but for your convenience since version 2 of the toolkit, you can configure all the following through the administrator interface here http://portal.mazizone.eu/admin_guestbook.
 
 
 ### Tags
