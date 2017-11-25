@@ -8,4 +8,7 @@ Please also note that the MAZI Guestbook is an under development application. We
 
 Guidelines for customizing your Guestbook (assuming you can use a remote terminal) are available here: https://github.com/mazi-project/guestbook/wiki/Guestbook-Manual
 
+**NEW:** Since v.2 the most important customization procedures (header photo, main message, upload limits, and more) are possible through the web interface. You can access it through the special button available for Guestbook in the "Applications" menu, at the admin portal.
+
+
 
