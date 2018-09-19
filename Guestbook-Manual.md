@@ -24,10 +24,18 @@ In order to enable data analysis, or adding to another guestbook, or another for
 
 See: https://github.com/mazi-project/mazi-board/issues and please feel free to contribute.
 
+## Advanced editing
+Basic editing of the Guestbook interface can be carried out through the MAZIzone admin interface, via the Applications page. If you wish to manually edit the interface in more details, you can do this via ssh and sftp.
+To change the look and feel of the interface pages, edit
+**/var/www/html/mazi-board/src/www/js/templates/header_tmpl.html** and 
+**/var/www/html/mazi-board/src/www/js/templates/submission_input_tmpl.html**
+Other templates can be found in this folder.
+
+
 
 ## Under development features
 
--
+- (this section to be filled in)
 
 
 ## THE FOLLOWING GUIDELINES ARE DEPRECATED
